@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tangkap Buah</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style0.css">
+</head>
+<body>
+
+ <header class="top-header">
+    <div class="nav-bar">
+      <a href="my_first_page.html" class="brand-text">💖 Portfolio</a>
+      <button class="menu-btn" id="menuToggle" type="button">☰ Menu</button>
+    </div>
+
+    <nav class="top-dropdown" id="topDropdown" aria-label="Main Menu">
+      <div class="dropdown-links">
+        <a href="my_first_page.html">Home</a>
+        <a href="profile.html">Profile</a>
+        <a href="responsive_cards.html">Cards</a>
+		<a href="index.html">Game</a>
+        <a href="profile.html#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+  
+  <main class="game">
+    <header class="top-bar">
+      <h1>Tangkap Buah</h1>
+      <p>Skor <strong id="score">0</strong></p>
+      <p>Tahap <strong id="level">1</strong></p>
+      <p>Terbaik <strong id="best">0</strong></p>
+      <div id="lives" class="lives" role="img" aria-label="3 nyawa"></div>
+    </header>
+
+    <div class="stage">
+      <canvas id="canvas" width="800" height="500"></canvas>
+
+      <section id="panel" class="panel">
+        <h2 id="panel-title">Sedia?</h2>
+        <p id="panel-text">Tangkap buah, elakkan bom. Terlepas buah atau kena bom, hilang satu nyawa.</p>
+        <button id="start-btn" type="button">Mula main</button>
+      </section>
+    </div>
+
+    <p class="help">Gerakkan bakul dengan tetikus, jari, atau kekunci ← →</p>
+  </main>
+
+  <script src="script.js"></script>
+   <script src="script0.js"></script>
+</body>
+</html>

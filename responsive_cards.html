@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Bootstrap Cards</title>
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Quicksand:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style0.css" />
+</head>
+<body>
+
+  <header class="top-header">
+    <div class="nav-bar">
+      <a href="my_first_page.html" class="brand-text">💖 Portfolio</a>
+      <button class="menu-btn" id="menuToggle" type="button">☰ Menu</button>
+    </div>
+
+    <nav class="top-dropdown" id="topDropdown" aria-label="Main Menu">
+      <div class="dropdown-links">
+         <a href="my_first_page.html">Home</a>
+        <a href="profile.html">Profile</a>
+        <a href="responsive_cards.html">Cards</a>
+		<a href="index.html">Game</a>
+        <a href="profile.html#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="popup-card">
+      <span class="section-badge">Responsive Cards</span>
+      <h1 class="mb-2" style="color: #d63384;">TYPES OF FLOWERS</h1>
+      <p class="mb-4" style="color: var(--text-muted);">
+        A little garden of pastel petals—each with its own gentle charm and mood.
+      </p>
+
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card custom-card card-blush">
+            <img
+              src="flower1.jpeg"
+              alt="Soft pink flowers card image"
+              class="card-img-top img-fluid"
+            />
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Camellia</h5>
+              <p class="card-text">
+                Camellia is a genus of more than 220 flowering evergreen shrubs and trees in the family Theaceae, 
+				native to tropical and subtropical parts of Asia and best known for ornamental blooms, tea 
+				(Camellia sinensis), and seed oil.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card custom-card card-berry">
+            <img
+              src="flower2.jpeg"
+              alt="Pastel floral card image"
+              class="card-img-top img-fluid"
+            />
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Iris</h5>
+              <p class="card-text">
+                An iris is a flowering perennial 
+				in the Iris genus (family Iridaceae) known for symmetrical six-lobed blooms with 
+				three upright "standards" (petals) and three drooping "falls" (sepals
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card custom-card card-peach">
+            <img
+              src="flower3.jpeg"
+              alt="Pastel pink petals card image"
+              class="card-img-top img-fluid"
+            />
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Marigold</h5>
+              <p class="card-text">
+               A marigold is a bright yellow, orange, or reddish flowering plant in the daisy family (Asteraceae)
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="mb-0">
+      &copy; 2026 darwisyah~
+    </p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script0.js"></script>
+</body>
+</html>
